@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full Stack Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">xDravynx<span></span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark and light theme" title="Toggle theme">
+          ☀️
+        </button>
+        <button id="menuToggle" class="icon-btn menu-btn" aria-label="Toggle menu">
+          ☰
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero container">
+      <p class="eyebrow">Full Stack Web Developer</p>
+      <h1>Hi, I'm <span class="accent">David Thayer</span>.<br />I build fast, accessible web apps.</h1>
+      <p class="hero-desc">
+        Focused on clean frontend architecture, responsive interfaces, and scalable backend APIs using HTML, CSS, JavaScript, and React.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="grid projects-grid">
+        <article class="card project-card">
+          <h3>Dynamic Task Manager (CRUD)</h3>
+          <p>Productivity tracker with categorization, due dates, status filters, and persistent localStorage state.</p>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+          <div class="card-links">
+            <a href="https://xdravynx.github.io/task-manager/" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="#" target="_blank" rel="noreferrer">Live Demo ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <h3>Real-Time Weather Telemetry</h3>
+          <p>Global city weather lookup displaying live metrics, dynamic icons, and a 5-day forecast with graceful error handling.</p>
+          <div class="tags">
+            <span>React</span><span>REST API</span><span>CSS Grid</span>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/xDravynx/weather-app" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="#" target="_blank" rel="noreferrer">Live Demo ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <h3>E-Commerce Storefront</h3>
+          <p>Responsive product catalog powered by FakeStoreAPI featuring category filtering and a slide-out shopping cart drawer.</p>
+          <div class="tags">
+            <span>React</span><span>Flexbox</span><span>State</span>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/xDravynx/ecommerce-store" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="#" target="_blank" rel="noreferrer">Live Demo ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section container">
+      <h2 class="section-title">Tech Stack & Skills</h2>
+      <div class="grid skills-grid">
+        <div class="card">
+          <h3>Frontend</h3>
+          <p class="muted">HTML5, CSS3 (Flexbox & Grid), JavaScript (ES6+), React, Responsive Design</p>
+        </div>
+        <div class="card">
+          <h3>Backend & Data</h3>
+          <p class="muted">Node.js, Express, REST APIs, SQL, LocalStorage</p>
+        </div>
+        <div class="card">
+          <h3>Tools & Deployment</h3>
+          <p class="muted">Git, GitHub, Vercel, Netlify, GitHub Pages, VS Code</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume / Credentials Section -->
+    <section id="resume" class="section container">
+      <div class="section-header">
+        <h2 class="section-title">Resume & Credentials</h2>
+        <a href="ResumeTech.pdf" download class="btn btn-outline">Download PDF</a>
+      </div>
+
+      <div class="timeline">
+        <div class="card timeline-item">
+          <div class="timeline-top">
+            <h3>Full Stack Web Development Intern</h3>
+            <span class="badge">2026</span>
+          </div>
+          <p class="muted">Datheon Academy</p>
+          <p>Built and deployed responsive frontend applications, REST API integrations, and interactive CRUD tools hosted live on cloud platforms.</p>
+        </div>
+
+        <div class="card timeline-item">
+          <div class="timeline-top">
+            <h3>B.S. in Computer Science</h3>
+            <span class="badge">2025 – 2027</span>
+          </div>
+          <p class="muted">State University</p>
+          <p>Coursework in Data Structures, Algorithms, Web Systems, and Software Engineering.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <h2 class="section-title">Contact</h2>
+      <p class="muted contact-desc">
+        Open to internships, freelance projects, and collaboration. Reach out directly through any channel below.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:dthayer82@icloud.com" class="btn btn-primary">Email Me</a>
+        <a href="https://github.com/xDravynx" target="_blank" rel="noreferrer" class="btn btn-outline">GitHub</a>
+        <a href="https://linkedin.com/in/david-thayer-90989858/" target="_blank" rel="noreferrer" class="btn btn-outline">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© 2027 xDravynx Built with HTML, CSS & JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
